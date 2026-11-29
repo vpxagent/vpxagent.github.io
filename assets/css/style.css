@@ -351,7 +351,10 @@ ul, ol { list-style: none; }
   font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
   padding: 6px 11px; border-radius: 999px;
 }
-.pcard__body { padding: 16px 4px 0; }
+.pcard__body { padding: 16px 4px 0; flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+/* Butonlar kartlar arasında aynı hizada dursun */
+.pcard__cta { margin-top: auto; min-height: 46px; padding: 0 20px; font-size: 14.5px; }
+.pcard__body p:has(+ .pcard__cta) { margin-bottom: 16px; }
 .pcard__body h3 { font-family: var(--font-head); font-weight: 800; font-size: 26px; text-transform: uppercase; color: var(--white); line-height: 1.05; }
 .pcard__body p { margin-top: 6px; font-size: 14.5px; color: var(--muted); }
 
