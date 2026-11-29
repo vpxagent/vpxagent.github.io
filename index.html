@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'" />
+  <title>VPX Agent — İşletmenize Modern Web Sitesi</title>
+  <meta name="description" content="VPX Agent, web sitesi olmayan işletmelere hızlı ve mobil uyumlu siteler hazırlar. Önce ücretsiz demonuzu görün, beğenirseniz ödeyin." />
+  <meta name="theme-color" content="#1C1C1E" />
+
+  <meta property="og:title" content="VPX Agent — İşletmenize Modern Web Sitesi" />
+  <meta property="og:description" content="Önce ücretsiz demonuzu görün. Sitenizi görmeden ödeme yok." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.png" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="favicon.ico" sizes="32x32 48x48" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <link rel="preload" href="assets/fonts/barlow-800-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#ana-icerik">İçeriğe geç</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="brand" aria-label="VPX Agent ana sayfa">
+      <span class="brand__crop"><img src="logo-mark.webp" alt="" width="200" height="62" decoding="async" /></span>
+    </a>
+
+    <nav class="nav__links" aria-label="Ana menü">
+      <a class="arc arc--link" href="#portfoy">Portföy</a>
+      <a class="arc arc--link" href="#hizmetler">Hizmetler</a>
+      <a class="arc arc--link" href="#surec">Süreç</a>
+      <a class="arc arc--link" href="#fiyat">Fiyat</a>
+      <a class="arc arc--link" href="#sss">SSS</a>
+      <a class="arc arc--link" href="#iletisim">İletişim</a>
+    </nav>
+
+    <a href="https://ig.me/m/vpxagent" target="_blank" rel="noopener noreferrer" class="btn btn--primary arc nav__cta">
+      <span class="arc-core" aria-hidden="true"></span>
+      <span class="btn__label">Ücretsiz Demo İste</span>
+    </a>
+
+    <button type="button" class="burger arc" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobilMenu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobil menü (beyaz panel = %30 rolü) -->
+  <div class="mmenu" id="mobilMenu" hidden>
+    <nav class="mmenu__links" aria-label="Mobil menü">
+      <a href="#portfoy" data-mm>Portföy</a>
+      <a href="#hizmetler" data-mm>Hizmetler</a>
+      <a href="#surec" data-mm>Süreç</a>
+      <a href="#fiyat" data-mm>Fiyat</a>
+      <a href="#sss" data-mm>SSS</a>
+      <a href="#iletisim" data-mm>İletişim</a>
+    </nav>
+    <a class="mmenu__ig" href="https://www.instagram.com/vpxagent/" target="_blank" rel="noopener noreferrer">@vpxagent</a>
+  </div>
+
+  <main id="ana-icerik">
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__rings" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <div class="hero__inner wrap">
+        <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>Web sitesi stüdyosu · Türkiye &amp; global</p>
+        <h1 class="hero__title" data-reveal>
+          <span class="sr-only">VPX Agent — İşletmelere web sitesi tasarımı</span>
+          <span class="hero__mark" aria-hidden="true">VPX</span>
+          <span class="hero__name" aria-hidden="true">Agent</span>
+        </h1>
+        <p class="hero__lead" data-reveal>
+          Web siteniz yoksa biz hazırlarız.
+          <strong>Önce ücretsiz demonuzu görün, beğenirseniz ödeyin.</strong>
+        </p>
+        <div class="hero__cta" data-reveal>
+          <a href="https://ig.me/m/vpxagent" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg arc">
+            <span class="arc-core" aria-hidden="true"></span>
+            <span class="btn__label">Ücretsiz Demo İste</span>
+          </a>
+          <a href="#portfoy" class="btn btn--ghost btn--lg arc">
+            <span class="arc-core" aria-hidden="true"></span>
+            <span class="btn__label">Örnekleri Gör</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#portfoy" class="hero__scroll" aria-label="Aşağı kaydır">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Sektör şeridi -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Kuaför</span><i></i><span>Restoran</span><i></i><span>Çiçekçi</span><i></i><span>Klinik</span><i></i><span>Pastane</span><i></i><span>Berber</span><i></i>
+        <span>Kuaför</span><i></i><span>Restoran</span><i></i><span>Çiçekçi</span><i></i><span>Klinik</span><i></i><span>Pastane</span><i></i><span>Berber</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ 2. PORTFÖY ============ -->
+    <section class="section" id="portfoy" aria-labelledby="portfoy-baslik">
+      <div class="wrap">
+        <header class="shead">
+          <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>Portföy</p>
+          <h2 class="h2" id="portfoy-baslik" data-reveal>Sektörünüze göre<br />hazır demolar</h2>
+          <p class="shead__lead" data-reveal>Her sektör için ayrı bir demo hazırlıyoruz. Bağlantılar çok yakında burada.</p>
+        </header>
+      </div>
+
+      <div class="rail" data-reveal>
+        <ul class="rail__list" role="list">
+          <li class="pcard">
+            <figure class="pcard__shot">
+              <img data-shot src="assets/img/portfolio/kuafor.webp" alt="Kuaför demo sitesinin ekran görüntüsü" width="800" height="1000" loading="lazy" decoding="async" />
+              <span class="tag">Yakında</span>
+            </figure>
+            <div class="pcard__body">
+              <h3>Kuaför</h3>
+              <p>Online randevu, hizmet listesi ve çalışma saatleri.</p>
+            </div>
+          </li>
+          <li class="pcard">
+            <figure class="pcard__shot">
+              <img data-shot src="assets/img/portfolio/restoran.webp" alt="Restoran demo sitesinin ekran görüntüsü" width="800" height="1000" loading="lazy" decoding="async" />
+              <span class="tag">Yakında</span>
+            </figure>
+            <div class="pcard__body">
+              <h3>Restoran</h3>
+              <p>Dijital menü, masa rezervasyonu ve konum.</p>
+            </div>
+          </li>
+          <li class="pcard">
+            <figure class="pcard__shot">
+              <img data-shot src="assets/img/portfolio/cicekci.webp" alt="Çiçekçi demo sitesinin ekran görüntüsü" width="800" height="1000" loading="lazy" decoding="async" />
+              <span class="tag">Yakında</span>
+            </figure>
+            <div class="pcard__body">
+              <h3>Çiçekçi</h3>
+              <p>Ürün vitrini ve sipariş talebi.</p>
+            </div>
+          </li>
+          <li class="pcard">
+            <figure class="pcard__shot">
+              <img data-shot src="assets/img/portfolio/klinik.webp" alt="Klinik demo sitesinin ekran görüntüsü" width="800" height="1000" loading="lazy" decoding="async" />
+              <span class="tag">Yakında</span>
+            </figure>
+            <div class="pcard__body">
+              <h3>Klinik</h3>
+              <p>Uzman tanıtımı, randevu ve iletişim.</p>
+            </div>
+          </li>
+          <li class="pcard">
+            <figure class="pcard__shot">
+              <img data-shot src="assets/img/portfolio/pastane.webp" alt="Pastane demo sitesinin ekran görüntüsü" width="800" height="1000" loading="lazy" decoding="async" />
+              <span class="tag">Yakında</span>
+            </figure>
+            <div class="pcard__body">
+              <h3>Pastane</h3>
+              <p>Ürün kataloğu ve özel sipariş formu.</p>
+            </div>
+          </li>
+          <li class="pcard">
+            <figure class="pcard__shot">
+              <img data-shot src="assets/img/portfolio/berber.webp" alt="Berber demo sitesinin ekran görüntüsü" width="800" height="1000" loading="lazy" decoding="async" />
+              <span class="tag">Yakında</span>
+            </figure>
+            <div class="pcard__body">
+              <h3>Berber</h3>
+              <p>Hızlı randevu, fiyat listesi ve galeri.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 3. NELER YAPIYORUZ ============ -->
+    <section class="section" id="hizmetler" aria-labelledby="hizmet-baslik">
+      <div class="wrap">
+        <header class="shead">
+          <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>Neler yapıyoruz</p>
+          <h2 class="h2" id="hizmet-baslik" data-reveal>Sitenin yanında<br />işinizi de kolaylaştırırız</h2>
+        </header>
+
+        <ul class="services" role="list">
+          <li class="svc" data-reveal>
+            <span class="svc__no">01</span>
+            <h3>Randevu sistemi</h3>
+            <p>Müşterileriniz telefon açmadan siteden gün ve saat seçer, randevusunu alır.</p>
+          </li>
+          <li class="svc" data-reveal>
+            <span class="svc__no">02</span>
+            <h3>Dijital menü</h3>
+            <p>QR kodla açılan, kolayca güncellenen menü. Fiyat değişince yeniden baskıya gerek kalmaz.</p>
+          </li>
+          <li class="svc" data-reveal>
+            <span class="svc__no">03</span>
+            <h3>Sipariş sistemi</h3>
+            <p>Ürünlerinizi listeleyin, siparişler doğrudan size ulaşsın.</p>
+          </li>
+          <li class="svc" data-reveal>
+            <span class="svc__no">04</span>
+            <h3>Mobil uyum</h3>
+            <p>Ziyaretçilerin çoğu telefondan gelir. Siteniz her ekranda düzgün görünür ve hızlı açılır.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 4. NASIL ÇALIŞIR ============ -->
+    <section class="section" id="surec" aria-labelledby="surec-baslik">
+      <div class="wrap">
+        <header class="shead">
+          <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>Nasıl çalışır</p>
+          <h2 class="h2" id="surec-baslik" data-reveal>Üç adımda<br />yayındasınız</h2>
+        </header>
+
+        <ol class="steps" role="list">
+          <li class="step" data-reveal>
+            <span class="step__ring" aria-hidden="true"><span>1</span></span>
+            <div>
+              <h3>Ücretsiz demo</h3>
+              <p>İşletmenizi kısaca anlatın, size özel bir demo site hazırlayalım. Ücret ya da taahhüt yok.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__ring" aria-hidden="true"><span>2</span></span>
+            <div>
+              <h3>Onay</h3>
+              <p>Demoyu inceleyin, değişmesini istediğiniz yerleri söyleyin. Beğendiğinizde onaylayın.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__ring" aria-hidden="true"><span>3</span></span>
+            <div>
+              <h3>Teslim</h3>
+              <p>Siteniz yayına alınır ve bağlantısı size teslim edilir. Instagram bio’nuza hemen ekleyebilirsiniz.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 5. GARANTİ ============ -->
+    <section class="section section--tight" id="garanti" aria-labelledby="garanti-baslik">
+      <div class="wrap">
+        <div class="guarantee" data-reveal>
+          <span class="guarantee__ring" aria-hidden="true"></span>
+          <p class="guarantee__kicker">Garanti</p>
+          <h2 class="guarantee__title" id="garanti-baslik">Sitenizi görmeden<br />ödeme yok.</h2>
+          <p class="guarantee__text">Önce demonuzu hazırlıyoruz. Siteyi görüp onaylamadan sizden ödeme istemiyoruz.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. FİYAT ============ -->
+    <section class="section section--tight" id="fiyat" aria-labelledby="fiyat-baslik">
+      <div class="wrap">
+        <div class="price" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Fiyat</p>
+            <h2 class="h2" id="fiyat-baslik">Fiyat için<br />bize yazın</h2>
+            <p class="price__text">Her işletmenin ihtiyacı farklı. Ne istediğinizi anlatın, size net bir fiyat verelim.</p>
+          </div>
+          <a class="btn btn--ghost btn--lg arc" href="https://www.instagram.com/vpxagent/" target="_blank" rel="noopener noreferrer">
+            <span class="arc-core" aria-hidden="true"></span>
+            <span class="btn__label">Instagram’dan Yaz</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. SSS ============ -->
+    <section class="section" id="sss" aria-labelledby="sss-baslik">
+      <div class="wrap wrap--narrow">
+        <header class="shead">
+          <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>SSS</p>
+          <h2 class="h2" id="sss-baslik" data-reveal>Sık sorulan<br />sorular</h2>
+        </header>
+
+        <div class="faq" data-reveal>
+          <details class="faq__item arc">
+            <summary>
+              <span>Site ne kadar sürede teslim edilir?</span>
+              <span class="arc-core arc-core--toggle" aria-hidden="true"></span>
+            </summary>
+            <p>Demonuzu onayladıktan sonra siteniz 3–5 iş günü içinde yayına alınır.</p>
+          </details>
+          <details class="faq__item arc">
+            <summary>
+              <span>Düzenleme hakkım var mı?</span>
+              <span class="arc-core arc-core--toggle" aria-hidden="true"></span>
+            </summary>
+            <p>Evet. Demo aşamasında istediğiniz kadar değişiklik yapabiliriz, sınır yok. Teslimden sonraki 1 ay boyunca yazı, fotoğraf ve fiyat gibi küçük düzenlemeler de ücretsizdir.</p>
+          </details>
+          <details class="faq__item arc">
+            <summary>
+              <span>Alan adı ve hosting nasıl oluyor?</span>
+              <span class="arc-core arc-core--toggle" aria-hidden="true"></span>
+            </summary>
+            <p>İki seçeneğiniz var: Alan adını önerdiğimiz ya da istediğiniz bir firmadan kendiniz alabilirsiniz, kurulumu biz yaparız. Ya da alan adını biz alırız; bu durumda 1 yıllık alan adı ve hosting fiyata dahil edilir. İki durumda da isterseniz yıllık bakım paketi ekleyebiliriz.</p>
+          </details>
+          <details class="faq__item arc">
+            <summary>
+              <span>Ödemeyi nasıl yapıyorum?</span>
+              <span class="arc-core arc-core--toggle" aria-hidden="true"></span>
+            </summary>
+            <p>Demo ücretsizdir. Demoyu onayladığınızda ücretin %50’si, siteniz yayına alındığında kalan %50’si havale/EFT ile ödenir.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. İLETİŞİM ============ -->
+    <section class="section contact" id="iletisim" aria-labelledby="iletisim-baslik">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal><span class="dot" aria-hidden="true"></span>İletişim</p>
+        <h2 class="contact__title" id="iletisim-baslik" data-reveal>Sitenizi<br />birlikte yapalım.</h2>
+
+        <div class="contact__actions" data-reveal>
+          <a href="https://ig.me/m/vpxagent" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg arc">
+            <span class="arc-core" aria-hidden="true"></span>
+            <span class="btn__label">Ücretsiz Demo İste</span>
+          </a>
+          <button type="button" class="btn btn--ghost btn--lg arc" data-soon>
+            <span class="arc-core" aria-hidden="true"></span>
+            <span class="btn__label">WhatsApp · Yakında</span>
+          </button>
+          <a class="btn btn--ghost btn--lg arc" href="https://www.instagram.com/vpxagent/" target="_blank" rel="noopener noreferrer">
+            <span class="arc-core" aria-hidden="true"></span>
+            <span class="btn__label">Instagram · @vpxagent</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer__top">
+      <a href="#hero" class="brand" aria-label="VPX Agent, başa dön">
+        <span class="brand__crop"><img src="logo-mark.webp" alt="" width="200" height="62" loading="lazy" decoding="async" /></span>
+      </a>
+      <nav class="footer__nav" aria-label="Alt menü">
+        <a class="arc arc--link" href="#portfoy">Portföy</a>
+        <a class="arc arc--link" href="#hizmetler">Hizmetler</a>
+        <a class="arc arc--link" href="#surec">Süreç</a>
+        <a class="arc arc--link" href="#fiyat">Fiyat</a>
+        <a class="arc arc--link" href="#sss">SSS</a>
+        <a class="arc arc--link" href="#iletisim">İletişim</a>
+        <a class="arc arc--link" href="https://www.instagram.com/vpxagent/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </nav>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© <span id="yil">2026</span> VPX Agent</p>
+      <p>WhatsApp: Yakında</p>
+    </div>
+  </footer>
+
+  <!-- Mobil yapışkan ana buton -->
+  <div class="dock" id="dock">
+    <a href="https://ig.me/m/vpxagent" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--block arc">
+      <span class="arc-core" aria-hidden="true"></span>
+      <span class="btn__label">Ücretsiz Demo İste</span>
+    </a>
+  </div>
+
+  <!-- Ekran okuyucu duyurusu -->
+  <p class="sr-only" id="duyuru" aria-live="polite"></p>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
