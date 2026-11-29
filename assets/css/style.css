@@ -304,13 +304,15 @@ ul, ol { list-style: none; }
    SEKTÖR ŞERİDİ
    ============================================================ */
 .ticker { border-block: 1px solid var(--line-soft); background: var(--bg-2); overflow: hidden; padding: 18px 0; }
-.ticker__track { display: flex; align-items: center; gap: 28px; width: max-content; animation: slide 36s linear infinite; }
+.ticker__track { display: flex; align-items: center; gap: 0; width: max-content; animation: slide 120s linear infinite; }
+/* İki grup birebir eşit: boşluk grup İÇİNDE (gap + padding-right), döngü -%50 ile kesintisiz */
+.ticker__group { display: flex; align-items: center; flex: none; min-width: 100vw; gap: 28px; padding-right: 28px; }
 .ticker__track span {
   font-family: var(--font-head); font-weight: 800; text-transform: uppercase;
-  font-size: clamp(1.5rem, 5vw, 2.4rem); color: var(--white); letter-spacing: 0.01em;
+  font-size: clamp(1.5rem, 5vw, 2.4rem); color: var(--white); letter-spacing: 0.01em; white-space: nowrap;
 }
 .ticker__track i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, 0.4); flex: none; }
-@keyframes slide { to { transform: translateX(-50%); } }
+@keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* ============================================================
    BÖLÜM KABUĞU
