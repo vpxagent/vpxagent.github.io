@@ -15,7 +15,10 @@
     if (dock) {
       var contact = document.getElementById('iletisim');
       var nearContact = contact && contact.getBoundingClientRect().top < window.innerHeight * 0.85;
-      var show = y > window.innerHeight * 0.6 && !nearContact;
+      var price = document.getElementById('fiyat');
+      var pr = price && price.getBoundingClientRect();
+      var inPrice = pr && pr.top < window.innerHeight && pr.bottom > 0; /* fiyat bölümünde dock gizli */
+      var show = y > window.innerHeight * 0.6 && !nearContact && !inPrice;
       dock.classList.toggle('is-visible', show);
       dock.inert = !show;
     }

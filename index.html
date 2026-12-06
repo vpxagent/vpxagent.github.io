@@ -20,7 +20,8 @@
 
   <link rel="preload" href="assets/fonts/barlow-800-latin.woff2" as="font" type="font/woff2" crossorigin />
 
-  <link rel="stylesheet" href="assets/css/style.css?v=6" />
+  <link rel="stylesheet" href="assets/css/style.css?v=8" />
+  <link rel="stylesheet" href="assets/css/hesaplayici.css?v=8" />
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -267,16 +268,76 @@
     <!-- ============ 6. FİYAT ============ -->
     <section class="section section--tight" id="fiyat" aria-labelledby="fiyat-baslik">
       <div class="wrap">
-        <div class="price" data-reveal>
-          <div>
+        <div class="calc">
+          <header class="calc__head" data-reveal>
             <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Fiyat</p>
-            <h2 class="h2" id="fiyat-baslik">Fiyat için<br />bize yazın</h2>
-            <p class="price__text">Her işletmenin ihtiyacı farklı. Ne istediğinizi anlatın, size net bir fiyat verelim.</p>
+            <h2 class="h2" id="fiyat-baslik">Projenin<br />tahmini fiyatı</h2>
+            <p class="calc__lead">Seçimlerinizi yapın, tahmini fiyat anında güncellensin.</p>
+          </header>
+
+          <!-- JS kapalıyken -->
+          <div class="calc__nojs">
+            <p>Fiyat işinizin kapsamına göre değişir. Ne istediğinizi bize yazın, size net bir fiyat verelim.</p>
+            <a class="btn btn--primary btn--lg arc" href="https://ig.me/m/vpxagent" target="_blank" rel="noopener noreferrer">
+              <span class="arc-core" aria-hidden="true"></span>
+              <span class="btn__label">Ücretsiz Demo İste</span>
+            </a>
           </div>
-          <a class="btn btn--ghost btn--lg arc" href="https://www.instagram.com/vpxagent/" target="_blank" rel="noopener noreferrer">
-            <span class="arc-core" aria-hidden="true"></span>
-            <span class="btn__label">Instagram’dan Yaz</span>
-          </a>
+
+          <div class="calc__app" id="hesaplayici">
+            <div class="calc__bar" aria-hidden="true">
+              <span>Tahmini fiyat</span>
+              <strong id="hesap-mini">9.000 ₺'den</strong>
+            </div>
+
+            <div class="calc__grid">
+              <div class="calc__opts">
+                <div id="hesap-gruplar"></div>
+
+                <div class="calc__fixed">
+                  <p class="calc__fixed-title">Teslim süresi</p>
+                  <p class="calc__fixed-text">Onaydan sonra 3–5 iş günü</p>
+                </div>
+
+                <fieldset class="calc__who">
+                  <legend class="calc__gtitle">Özetin başına eklensin <span class="calc__opt">(isteğe bağlı)</span></legend>
+                  <div class="calc__fields">
+                    <label class="calc__field" for="hesap-firma"><span>Firma adı</span>
+                      <input class="calc__input arc" id="hesap-firma" type="text" maxlength="80" autocomplete="organization" />
+                    </label>
+                    <label class="calc__field" for="hesap-ad"><span>Adınız</span>
+                      <input class="calc__input arc" id="hesap-ad" type="text" maxlength="80" autocomplete="name" />
+                    </label>
+                    <label class="calc__field" for="hesap-sektor"><span>Sektör</span>
+                      <input class="calc__input arc" id="hesap-sektor" type="text" maxlength="80" autocomplete="off" />
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <aside class="calc__side" aria-label="Tahmini fiyat özeti">
+                <div class="calc__card">
+                  <p class="calc__result" id="hesap-sonuc" aria-live="polite" aria-atomic="true"><span class="calc__rlabel">Tahmini fiyat:</span> <strong class="calc__amount" id="hesap-tutar">9.000 ₺'den</strong></p>
+                  <div class="calc__actions">
+                    <a class="btn btn--primary btn--lg btn--block arc" href="https://ig.me/m/vpxagent" target="_blank" rel="noopener">
+                      <span class="arc-core" aria-hidden="true"></span>
+                      <span class="btn__label">Ücretsiz Demo İste</span>
+                    </a>
+                    <button type="button" class="btn btn--ghost btn--lg btn--block arc" id="hesap-kopyala">
+                      <span class="arc-core" aria-hidden="true"></span>
+                      <span class="btn__label">Özeti kopyala</span>
+                    </button>
+                  </div>
+                  <p class="calc__status" id="hesap-durum" role="status" aria-live="polite"></p>
+                  <ul class="calc__notes">
+                    <li>Bu tutar tahminidir; kesin fiyat demonuz hazır olduktan sonra netleşir. Siteyi görmeden ödeme yok.</li>
+                    <li>Yıllık bakım paketi isteğe bağlıdır, ayrı fiyatlanır.</li>
+                    <li>Yönetim paneli, online ödeme ya da e-ticaret mi lazım? Bunlar için <a class="calc__link" href="https://ig.me/m/vpxagent" target="_blank" rel="noopener noreferrer">bize yazın</a>.</li>
+                  </ul>
+                </div>
+              </aside>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -379,6 +440,7 @@
   <!-- Ekran okuyucu duyurusu -->
   <p class="sr-only" id="duyuru" aria-live="polite"></p>
 
-  <script src="assets/js/main.js?v=6" defer></script>
+  <script src="assets/js/main.js?v=8" defer></script>
+  <script src="assets/js/hesaplayici.js?v=8" defer></script>
 </body>
 </html>

@@ -1,0 +1,129 @@
+/* ============================================================
+   FİYAT HESAPLAYICI — style.css değişkenlerini ve .arc dilini kullanır.
+   Renk rolleri: antrasit zemin, beyaz yazı/seçim, lime YALNIZCA "Ücretsiz Demo İste" (.btn--primary).
+   Seçili seçenek: beyaz kontur + dolu reaktör çekirdeği. Lime yok.
+   ============================================================ */
+
+.calc__head { margin-bottom: clamp(24px, 5vw, 44px); }
+.calc__lead { margin-top: 16px; color: var(--muted); max-width: 42ch; }
+
+/* JS kapalıyken yalnızca DM çağrısı; JS açıkken hesaplayıcı */
+.calc__nojs { display: none; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); }
+.calc__nojs p { margin-bottom: 18px; color: var(--muted); max-width: 44ch; }
+html:not(.js) .calc__nojs { display: block; }
+html:not(.js) .calc__app { display: none; }
+
+.calc__grid { display: grid; gap: 28px; }
+
+/* ---------- Seçenek grupları ---------- */
+.calc__group { margin-bottom: 30px; }
+.calc__gtitle {
+  font-family: var(--font-head); font-weight: 800; text-transform: uppercase;
+  font-size: 22px; line-height: 1.1; letter-spacing: 0.01em; color: var(--white);
+  margin-bottom: 12px; padding: 0;
+}
+.calc__opt { font-family: var(--font-body); font-weight: 600; font-size: 13px; text-transform: none; letter-spacing: 0; color: var(--muted); }
+.calc__list { display: grid; gap: 10px; }
+
+/* Seçenek düğmesi */
+.opt {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px;
+  width: 100%; min-height: 60px; padding: 14px 16px;
+  text-align: left; color: var(--white);
+  border: 1px solid var(--line); border-radius: 18px;
+  background: transparent;
+}
+.opt__body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.opt__name { font-weight: 700; font-size: 15.5px; line-height: 1.3; overflow-wrap: anywhere; }
+.opt__desc { font-size: 13.5px; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+.opt__price { font-weight: 700; font-size: 14.5px; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--white); }
+.opt__price.is-incl { font-weight: 600; color: var(--muted); }
+
+/* Seçili: beyaz kontur, hafif beyaz zemin, reaktör çekirdeği yanık */
+.opt[aria-pressed="true"] {
+  border-color: var(--white);
+  background: rgba(255, 255, 255, 0.07);
+}
+.opt[aria-pressed="true"] .arc-core--toggle { opacity: 1; box-shadow: 0 0 10px rgba(var(--arc), 0.55); }
+.opt[aria-pressed="true"] .arc-core--toggle::after { transform: scale(1.2); box-shadow: 0 0 6px rgba(var(--arc), 0.8); }
+.opt[aria-pressed="true"] .opt__price.is-incl { color: var(--text); }
+
+/* Kilitli (WhatsApp): seçili ama değiştirilemez */
+.opt.is-locked { cursor: default; }
+.opt.is-locked:hover { box-shadow: none; }
+.opt.is-locked:focus-visible { box-shadow: 0 0 0 1px rgba(var(--arc), 0.8), 0 0 0 5px rgba(var(--arc), 0.08), 0 0 26px -4px rgba(var(--arc), 0.4); }
+
+.calc__note { margin-top: 10px; padding-left: 2px; font-size: 14px; font-weight: 600; color: var(--white); }
+.calc__note[hidden] { display: none; }
+
+/* Sabit bilgi satırı (seçenek değil) */
+.calc__fixed {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px;
+  margin-bottom: 30px; padding: 16px 0;
+  border-block: 1px solid var(--line-soft);
+}
+.calc__fixed-title { font-family: var(--font-head); font-weight: 800; text-transform: uppercase; font-size: 22px; line-height: 1.1; color: var(--white); }
+.calc__fixed-text { font-weight: 700; color: var(--white); }
+
+/* ---------- İsteğe bağlı alanlar ---------- */
+.calc__who { border: 0; margin: 0; padding: 0; min-width: 0; }
+.calc__who .calc__gtitle { float: left; width: 100%; }
+.calc__fields { clear: both; display: grid; gap: 14px; }
+.calc__field { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.calc__input {
+  width: 100%; min-height: 52px; padding: 0 16px;
+  font: inherit; font-size: 16px; font-weight: 500; color: var(--white);
+  background: transparent; border: 1px solid var(--line); border-radius: 14px;
+}
+.calc__input:hover,
+.calc__input:focus { border-color: rgba(255, 255, 255, 0.5); }
+
+/* ---------- Sonuç kartı ---------- */
+.calc__card {
+  padding: clamp(22px, 5vw, 32px);
+  border: 1px solid var(--line); border-radius: calc(var(--radius) + 6px);
+  background: var(--bg-2);
+}
+.calc__result { display: flex; flex-direction: column; gap: 6px; }
+.calc__rlabel { font-size: 14px; font-weight: 600; color: var(--muted); }
+.calc__amount {
+  display: inline-block; font-family: var(--font-head); font-weight: 800; color: var(--white);
+  font-size: clamp(2.3rem, 11vw, 3.2rem); line-height: 1; letter-spacing: -0.005em; font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.calc__amount.is-bump { animation: calcBump 0.45s var(--ease); }
+@keyframes calcBump { 0% { opacity: 0.4; transform: translateY(5px); } 100% { opacity: 1; transform: none; } }
+
+.calc__actions { display: grid; gap: 10px; margin-top: 22px; }
+.calc__actions .btn { white-space: normal; text-align: center; }
+.calc__status { min-height: 1.6em; margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--white); }
+.calc__notes { margin-top: 14px; display: grid; gap: 10px; font-size: 13.5px; line-height: 1.55; color: var(--muted); }
+.calc__link { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+.calc__link:hover, .calc__link:focus-visible { text-decoration-thickness: 2px; }
+
+/* execCommand yedeği için ekran dışı alan */
+.calc__ghost { position: fixed; left: -9999px; top: 0; width: 1px; height: 1px; opacity: 0; }
+
+/* ---------- Mobil sabit fiyat şeridi (masaüstünde yok) ---------- */
+.calc__bar {
+  position: sticky; top: calc(var(--nav-h) + 8px); z-index: 30;
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  margin-bottom: 20px; padding: 10px 18px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: rgba(28, 28, 30, 0.94);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  font-size: 13.5px; font-weight: 600; color: var(--muted);
+}
+.calc__bar strong { font-family: var(--font-head); font-weight: 800; font-size: 22px; line-height: 1.2; color: var(--white); font-variant-numeric: tabular-nums; }
+
+@media (min-width: 640px) {
+  .calc__list--wide, .calc__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .calc__fields { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 960px) {
+  .calc__bar { display: none; }
+  .calc__grid { grid-template-columns: minmax(0, 1fr) 380px; gap: 48px; align-items: start; }
+  .calc__amount { font-size: 3rem; }
+  .calc__side { position: sticky; top: calc(var(--nav-h) + 24px); }
+}
