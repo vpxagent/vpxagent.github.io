@@ -558,3 +558,19 @@ ul, ol { list-style: none; }
   *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
   .js [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* ============================================================
+   METİN SAYFALARI — gizlilik.html, kosullar.html
+   ============================================================ */
+.doc { padding-block: clamp(32px, 6vw, 64px) clamp(56px, 9vw, 104px); }
+.doc__back { display: inline-block; margin-bottom: 28px; color: var(--muted); text-decoration: underline; text-underline-offset: 4px; }
+.doc__back:hover { color: var(--white); }
+.doc h1 { font-family: var(--font-head); font-weight: 800; font-size: clamp(2rem, 7vw, 3.4rem); line-height: 1.05; }
+.doc__date { margin-top: 12px; color: var(--muted); font-size: 14.5px; }
+.doc h2 { margin-top: 40px; font-size: 1.2rem; font-weight: 700; }
+.doc p, .doc ul { margin-top: 12px; max-width: 66ch; color: var(--text); }
+.doc ul { list-style: disc; padding-left: 20px; }
+.doc li + li { margin-top: 8px; }
+.doc a:not(.doc__back) { text-decoration: underline; text-underline-offset: 3px; }
+.doc__bar { padding-block: 18px; border-bottom: 1px solid var(--line-soft); }
+.doc__foot { border-top: 1px solid var(--line-soft); padding-block: 24px; color: var(--muted); font-size: 14px; }
