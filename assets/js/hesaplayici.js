@@ -5,7 +5,7 @@
 
   /* ============================================================
      FİYAT YAPILANDIRMASI
-     Onaylı fiyatlar (6 Aralık 2026). Tutarlar (₺) yalnızca burada değişir.
+     Onaylı fiyatlar (24 Aralık 2026). Tutarlar (₺) yalnızca burada değişir.
      Site türü seçeneğinin tutarı TABAN fiyattır; diğer gruplar tabana EK olarak eklenir.
      ============================================================ */
   var KONFIG = {
@@ -16,7 +16,7 @@
         id: 'tur', baslik: 'Site türü', ozetAd: 'Site türü', tekli: true, taban: true, varsayilan: 'tek',
         secenekler: [
           { id: 'tek', ad: 'Tek sayfa', aciklama: 'Her şey tek bir uzun sayfada.', tutar: 9000 },
-          { id: 'kurumsal', ad: 'Çok sayfalı kurumsal', aciklama: 'Hakkımızda, hizmetler, iletişim gibi ayrı sayfalar.', tutar: 18000 },
+          { id: 'kurumsal', ad: 'Çok sayfalı kurumsal', aciklama: 'Hakkımızda, hizmetler, iletişim gibi ayrı sayfalar.', tutar: 13000 },
           { id: 'emin', ad: 'Emin değilim', aciklama: 'Tek sayfa fiyatıyla başlarız.', not: 'Birlikte netleştiririz.', tutar: 9000 }
         ]
       },
